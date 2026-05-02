@@ -68,7 +68,7 @@ A mission-critical, high-throughput Incident Management System built for monitor
 ### Run the Application
 
 \`\`\`bash
-git clone https://github.com/YOUR_USERNAME/ims-project.git
+git clone https://github.com/ADITYAPAREKAR/ims-project.git
 cd ims-project
 docker compose up --build
 \`\`\`
